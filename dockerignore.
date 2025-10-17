@@ -1,0 +1,29 @@
+# تجاهل ملفات النظام
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.db
+*.sqlite3
+
+# تجاهل مجلدات التطوير
+.vscode/
+.idea/
+.env
+.env.local
+
+# تجاهل بيانات البوت
+data.json
+profile_data/photos/
+*.session
+
+# تجاهل ملفات Git
+.git
+.gitignore
+
+# تجاهل ملفات غير ضرورية
+*.log
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
